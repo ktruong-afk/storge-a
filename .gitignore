@@ -1,0 +1,5 @@
+_trang/
+.DS_Store
+Thumbs.db
+*.txt
+.env*

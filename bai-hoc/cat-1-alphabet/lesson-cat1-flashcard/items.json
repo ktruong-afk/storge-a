@@ -1,0 +1,302 @@
+[
+  {
+    "id": "item-a",
+    "value": "a",
+    "label": "A",
+    "audio": "file:item-a.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-aa",
+    "value": "ă",
+    "label": "Ă",
+    "audio": "file:item-aa.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-ac",
+    "value": "â",
+    "label": "Â",
+    "audio": "file:item-ac.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-b",
+    "value": "b",
+    "label": "B",
+    "audio": "file:item-b.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "bờ",
+      "bac": "bê"
+    }
+  },
+  {
+    "id": "item-c",
+    "value": "c",
+    "label": "C",
+    "audio": "file:item-c.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "cờ",
+      "bac": "xê"
+    }
+  },
+  {
+    "id": "item-d",
+    "value": "d",
+    "label": "D",
+    "audio": "file:item-d.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "dờ",
+      "bac": "dê"
+    }
+  },
+  {
+    "id": "item-dd",
+    "value": "đ",
+    "label": "Đ",
+    "audio": "file:item-dd.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "đờ",
+      "bac": "đê"
+    }
+  },
+  {
+    "id": "item-e",
+    "value": "e",
+    "label": "E",
+    "audio": "file:item-e.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-ee",
+    "value": "ê",
+    "label": "Ê",
+    "audio": "file:item-ee.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-g",
+    "value": "g",
+    "label": "G",
+    "audio": "file:item-g.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "gờ",
+      "bac": "giê"
+    }
+  },
+  {
+    "id": "item-h",
+    "value": "h",
+    "label": "H",
+    "audio": "file:item-h.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "hờ",
+      "bac": "hát"
+    }
+  },
+  {
+    "id": "item-i",
+    "value": "i",
+    "label": "I",
+    "audio": "file:item-i.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-k",
+    "value": "k",
+    "label": "K",
+    "audio": "file:item-k.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "cờ",
+      "bac": "ca"
+    }
+  },
+  {
+    "id": "item-l",
+    "value": "l",
+    "label": "L",
+    "audio": "file:item-l.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "lờ",
+      "bac": "e-lờ"
+    }
+  },
+  {
+    "id": "item-m",
+    "value": "m",
+    "label": "M",
+    "audio": "file:item-m.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "mờ",
+      "bac": "em-mờ"
+    }
+  },
+  {
+    "id": "item-n",
+    "value": "n",
+    "label": "N",
+    "audio": "file:item-n.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "nờ",
+      "bac": "en-nờ"
+    }
+  },
+  {
+    "id": "item-o",
+    "value": "o",
+    "label": "O",
+    "audio": "file:item-o.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-oo",
+    "value": "ô",
+    "label": "Ô",
+    "audio": "file:item-oo.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-oc",
+    "value": "ơ",
+    "label": "Ơ",
+    "audio": "file:item-oc.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-p",
+    "value": "p",
+    "label": "P",
+    "audio": "file:item-p.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "pờ",
+      "bac": "pê"
+    }
+  },
+  {
+    "id": "item-q",
+    "value": "q",
+    "label": "Q",
+    "audio": "file:item-q.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "quờ",
+      "bac": "quy"
+    }
+  },
+  {
+    "id": "item-r",
+    "value": "r",
+    "label": "R",
+    "audio": "file:item-r.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "rờ",
+      "bac": "e-rờ"
+    }
+  },
+  {
+    "id": "item-s",
+    "value": "s",
+    "label": "S",
+    "audio": "file:item-s.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "sờ",
+      "bac": "ét-sì"
+    }
+  },
+  {
+    "id": "item-t",
+    "value": "t",
+    "label": "T",
+    "audio": "file:item-t.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "tờ",
+      "bac": "tê"
+    }
+  },
+  {
+    "id": "item-u",
+    "value": "u",
+    "label": "U",
+    "audio": "file:item-u.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-uc",
+    "value": "ư",
+    "label": "Ư",
+    "audio": "file:item-uc.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  },
+  {
+    "id": "item-v",
+    "value": "v",
+    "label": "V",
+    "audio": "file:item-v.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "vờ",
+      "bac": "vê"
+    }
+  },
+  {
+    "id": "item-x",
+    "value": "x",
+    "label": "X",
+    "audio": "file:item-x.mp3",
+    "itemType": "letter",
+    "expReward": 10,
+    "readings": {
+      "nam": "xờ",
+      "bac": "ích-xì"
+    }
+  },
+  {
+    "id": "item-y",
+    "value": "y",
+    "label": "Y",
+    "audio": "file:item-y.mp3",
+    "itemType": "letter",
+    "expReward": 10
+  }
+]

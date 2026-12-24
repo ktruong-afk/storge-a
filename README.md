@@ -1,0 +1,44 @@
+# Nội dung Union Lab
+
+Bài học, chữ trên màn hình, giọng đọc và tranh của app Union Lab. App chỉ điều phối: mở lên là tải nội dung từ đây về máy, sau đó học được cả khi mất mạng.
+
+**Sửa ở đây là app của mọi người đổi theo, không phải cài lại.** Sau khi lưu, chờ 1 đến 2 phút cho máy kiểm tra. App xem có gì mới mỗi lần mở (cách nhau ít nhất 10 phút), hoặc khi bấm **Cài đặt › Tìm bài mới**.
+
+## Sửa nhanh trên web
+
+1. Mở file cần sửa, bấm hình cây bút.
+2. Sửa rồi bấm **Commit changes**.
+3. Vào mục **Actions**: dấu xanh là đã lên, dấu đỏ thì bấm vào xem dòng báo lỗi. Khi đỏ, app vẫn dùng bản đúng gần nhất.
+
+Muốn quay về bản trước: mở **History** của file và lấy lại nội dung cũ.
+
+## Để gì ở đâu
+
+| Thư mục | Nội dung |
+|---|---|
+| `bai-hoc/<danh mục>/category.json` | Tên, thứ tự và danh sách bài của một danh mục |
+| `bai-hoc/<danh mục>/<bài>/manifest.json` | Tên và mô tả bài |
+| `bai-hoc/<danh mục>/<bài>/items.json` | Các mục trong bài; mỗi mục cần `id`, `label`, `value` |
+| `bai-hoc/<danh mục>/<bài>/audio/<id>.mp3` | Giọng riêng của một mục |
+| `giong/<chữ>.mp3` | Giọng đọc dùng chung, ví dụ `giong/bàn.mp3`. Tên kiểu Telex (`banf.mp3`) cũng được và được dùng trước |
+| `tranh/<tiếng>.webp` | Tranh của một tiếng, vuông, nền trong. Có tranh ở đây thì thay tranh sẵn trong app |
+| `chu/vi.json`, `chu/en.json` | Sửa chữ trên màn hình: `"mã": "chữ mới"`. Chỉ ghi dòng cần sửa |
+| `lop-1/tap-1.json` | Bộ lớp 1. Có file này thì bộ lớp 1 mở trong app; bỏ đi thì đóng lại |
+
+Xoá file là app bỏ theo.
+
+## Bài do thầy cô gửi
+
+Thầy cô bấm **Tạo bài › Chép bài** trong app rồi dán vào mục **Issues**. Bài dán vào đã ghi sẵn tên từng file: duyệt xong thì tạo đúng các file đó (**Add file › Create new file**) và lưu.
+
+## Xin đừng đưa lên
+
+Kho này ai cũng xem được. Không đưa mật khẩu, khoá, tên hay ảnh học sinh, nội dung hoặc giọng đọc chưa được phép dùng.
+
+## Mở kho lần đầu
+
+Chỉ làm một lần, đúng thứ tự:
+
+1. **Settings › Pages › Source**: chọn **GitHub Actions**.
+2. Mở `may/phat-hanh.yml`, chép hết nội dung.
+3. Bấm **Add file › Create new file**, đặt tên `.github/workflows/phat-hanh.yml`, dán vào rồi **Commit changes**. Đây là phần để GitHub tự kiểm tra và đưa nội dung lên app sau mỗi lần sửa.

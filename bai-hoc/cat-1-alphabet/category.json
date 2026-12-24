@@ -1,0 +1,18 @@
+{
+  "id": "cat-1-alphabet",
+  "order": 1,
+  "title": "Bảng chữ cái",
+  "description": "Làm quen với 29 chữ cái tiếng Việt. Nhận mặt, nghe, và phân biệt từng ký tự.",
+  "level": 1,
+  "color": "#22d3ee",
+  "icon": "Aa",
+  "subLessonIds": [
+    "lesson-viet-alphabet-full",
+    "lesson-viet-handwriting-basic",
+    "lesson-cat1-flashcard",
+    "lesson-cat1-quiz",
+    "lesson-cat1-speed"
+  ],
+  "totalExpReward": 110,
+  "updatedAt": "9/4/2026"
+}

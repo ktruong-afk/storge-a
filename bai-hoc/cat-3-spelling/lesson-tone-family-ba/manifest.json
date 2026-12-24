@@ -1,0 +1,16 @@
+{
+  "id": "lesson-tone-family-ba",
+  "categoryId": "cat-3-spelling",
+  "order": 4,
+  "title": "Gia đình \"ba\"",
+  "description": "ba × 6 thanh: ba · bá · bà · bả · bã · bạ",
+  "type": "tone-family",
+  "defaultMode": "danh-van",
+  "expReward": 20,
+  "itemCount": 6,
+  "language": "vi",
+  "version": "1.0.0",
+  "timestamp": 1775717259750,
+  "updatedAt": "9/4/2026",
+  "itemsFile": "items.json"
+}

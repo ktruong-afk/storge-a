@@ -1,0 +1,13 @@
+{
+  "id": "lesson-viet-vowels",
+  "timestamp": 1744100000002,
+  "title": "Nguyên âm tiếng Việt",
+  "version": "1.0.0",
+  "description": "12 nguyên âm cơ bản: a ă â e ê i o ô ơ u ư y. Luyện nhận mặt và phát âm từng âm.",
+  "type": "vowels",
+  "defaultMode": "flashcard",
+  "language": "vi",
+  "itemsFile": "items.json",
+  "itemCount": 12,
+  "updatedAt": "08/04/2026"
+}

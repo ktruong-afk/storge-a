@@ -1,0 +1,18 @@
+{
+  "id": "cat-2-sounds",
+  "order": 2,
+  "title": "Âm & Dấu thanh",
+  "description": "Phân biệt nguyên âm, phụ âm và 6 thanh điệu. Nền tảng để ghép vần.",
+  "level": 1,
+  "color": "#fb923c",
+  "icon": "◌̣",
+  "subLessonIds": [
+    "lesson-viet-vowels",
+    "lesson-viet-consonants",
+    "lesson-viet-tones",
+    "lesson-viet-digraphs",
+    "lesson-cat2-listen-tones"
+  ],
+  "totalExpReward": 130,
+  "updatedAt": "9/4/2026"
+}

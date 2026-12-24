@@ -1,0 +1,13 @@
+{
+  "id": "lesson-viet-spelling-basic",
+  "timestamp": 1744100000006,
+  "title": "Đánh vần vần đơn",
+  "version": "1.0.0",
+  "description": "Xem animation ghép phụ âm + nguyên âm + thanh điệu theo từng bước. C → A → kéo sắc → CÁ.",
+  "type": "spelling",
+  "defaultMode": "danh-van",
+  "language": "vi",
+  "itemsFile": "items.json",
+  "itemCount": 25,
+  "updatedAt": "08/04/2026"
+}

@@ -1,0 +1,14 @@
+[
+  { "id": "hw-aw", "value": "ă", "label": "ă", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-ah", "value": "â", "label": "â", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-eh", "value": "ê", "label": "ê", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-oh", "value": "ô", "label": "ô", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-or", "value": "ơ", "label": "ơ", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-uh", "value": "ư", "label": "ư", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-dd", "value": "đ", "label": "đ", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-a-sac", "value": "á", "label": "á", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-a-huyen", "value": "à", "label": "à", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-a-hoi", "value": "ả", "label": "ả", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-a-nga", "value": "ã", "label": "ã", "audio": "", "hasStandaloneMeaning": false },
+  { "id": "hw-a-nang", "value": "ạ", "label": "ạ", "audio": "", "hasStandaloneMeaning": false }
+]

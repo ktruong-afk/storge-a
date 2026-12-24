@@ -1,0 +1,13 @@
+{
+  "id": "lesson-viet-digraphs",
+  "timestamp": 1744100000004,
+  "title": "Phụ âm ghép tiếng Việt",
+  "version": "1.0.0",
+  "description": "11 phụ âm ghép: ch gh gi kh ng ngh nh ph qu th tr. Phần dễ nhầm lẫn nhất khi học chữ Việt.",
+  "type": "digraphs",
+  "defaultMode": "quiz",
+  "language": "vi",
+  "itemsFile": "items.json",
+  "itemCount": 11,
+  "updatedAt": "08/04/2026"
+}

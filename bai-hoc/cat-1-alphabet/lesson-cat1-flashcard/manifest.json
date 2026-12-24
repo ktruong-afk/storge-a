@@ -1,0 +1,16 @@
+{
+  "id": "lesson-cat1-flashcard",
+  "categoryId": "cat-1-alphabet",
+  "order": 2,
+  "title": "Lật thẻ chữ cái",
+  "description": "Lật thẻ nhớ từng chữ. Bấm để lật, bấm tiếp để sang chữ mới.",
+  "type": "alphabet",
+  "defaultMode": "flashcard",
+  "expReward": 15,
+  "itemCount": 29,
+  "language": "vi",
+  "version": "1.0.0",
+  "timestamp": 1775717259696,
+  "updatedAt": "9/4/2026",
+  "itemsFile": "items.json"
+}

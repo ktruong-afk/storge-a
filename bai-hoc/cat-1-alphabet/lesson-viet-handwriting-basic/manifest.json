@@ -1,0 +1,13 @@
+{
+  "id": "lesson-viet-handwriting-basic",
+  "timestamp": 1775717259672,
+  "title": "Tập viết chữ có dấu",
+  "version": "1.0.0",
+  "description": "Tập viết ă, â, ê, ô, ơ, ư, đ và chữ a với năm dấu thanh.",
+  "type": "handwriting",
+  "defaultMode": "handwriting",
+  "language": "vi",
+  "itemsFile": "items.json",
+  "itemCount": 12,
+  "updatedAt": "11/04/2026"
+}

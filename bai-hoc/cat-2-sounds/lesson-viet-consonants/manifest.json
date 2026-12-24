@@ -1,0 +1,13 @@
+{
+  "id": "lesson-viet-consonants",
+  "timestamp": 1744100000003,
+  "title": "Phụ âm đơn tiếng Việt",
+  "version": "1.0.0",
+  "description": "17 phụ âm đơn: b c d đ g h k l m n p q r s t v x. Luyện đọc nhanh và ghi nhớ hình dạng chữ.",
+  "type": "consonants",
+  "defaultMode": "random",
+  "language": "vi",
+  "itemsFile": "items.json",
+  "itemCount": 17,
+  "updatedAt": "08/04/2026"
+}

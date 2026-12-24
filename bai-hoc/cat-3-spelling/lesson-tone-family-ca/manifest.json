@@ -1,0 +1,15 @@
+{
+  "id": "lesson-tone-family-ca",
+  "timestamp": 1744200000001,
+  "title": "Gia đình thanh: CA",
+  "version": "1.0.0",
+  "description": "Một âm gốc CA × 6 thanh điệu. Học phân biệt ca · cá · cà · cả · cã · cạ kèm giải nghĩa.",
+  "type": "tone-family",
+  "baseConsonant": "c",
+  "baseVowel": "a",
+  "defaultMode": "danh-van",
+  "language": "vi",
+  "itemsFile": "items.json",
+  "itemCount": 6,
+  "updatedAt": "09/04/2026"
+}

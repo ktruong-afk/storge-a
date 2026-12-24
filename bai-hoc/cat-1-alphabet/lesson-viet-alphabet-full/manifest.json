@@ -1,0 +1,13 @@
+{
+  "id": "lesson-viet-alphabet-full",
+  "timestamp": 1744100000001,
+  "title": "Bảng chữ cái tiếng Việt",
+  "version": "1.0.0",
+  "description": "Toàn bộ 29 chữ cái tiếng Việt theo thứ tự chuẩn. Học thuộc bảng chữ từ a đến y.",
+  "type": "alphabet-full",
+  "defaultMode": "simple",
+  "language": "vi",
+  "itemsFile": "items.json",
+  "itemCount": 29,
+  "updatedAt": "08/04/2026"
+}

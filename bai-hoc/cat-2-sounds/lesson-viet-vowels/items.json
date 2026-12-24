@@ -1,0 +1,74 @@
+[
+  {
+    "id": "item-a",
+    "value": "a",
+    "label": "a",
+    "audio": "tts:a"
+  },
+  {
+    "id": "item-aa",
+    "value": "ă",
+    "label": "ă",
+    "audio": "file:item-aa.mp3"
+  },
+  {
+    "id": "item-ac",
+    "value": "â",
+    "label": "â",
+    "audio": "tts:â"
+  },
+  {
+    "id": "item-e",
+    "value": "e",
+    "label": "e",
+    "audio": "tts:e"
+  },
+  {
+    "id": "item-ee",
+    "value": "ê",
+    "label": "ê",
+    "audio": "tts:ê"
+  },
+  {
+    "id": "item-i",
+    "value": "i",
+    "label": "i",
+    "audio": "tts:i"
+  },
+  {
+    "id": "item-o",
+    "value": "o",
+    "label": "o",
+    "audio": "tts:o"
+  },
+  {
+    "id": "item-oo",
+    "value": "ô",
+    "label": "ô",
+    "audio": "tts:ô"
+  },
+  {
+    "id": "item-oc",
+    "value": "ơ",
+    "label": "ơ",
+    "audio": "file:item-oc.mp3"
+  },
+  {
+    "id": "item-u",
+    "value": "u",
+    "label": "u",
+    "audio": "file:item-u.mp3"
+  },
+  {
+    "id": "item-uc",
+    "value": "ư",
+    "label": "ư",
+    "audio": "tts:ư"
+  },
+  {
+    "id": "item-y",
+    "value": "y",
+    "label": "y",
+    "audio": "file:item-y.mp3"
+  }
+]

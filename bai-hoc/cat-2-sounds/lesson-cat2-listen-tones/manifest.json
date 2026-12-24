@@ -1,0 +1,16 @@
+{
+  "id": "lesson-cat2-listen-tones",
+  "categoryId": "cat-2-sounds",
+  "order": 5,
+  "title": "Nghe & nhận biết thanh",
+  "description": "Nghe âm, xác định thanh điệu bằng màu sắc. Luyện tai.",
+  "type": "listen-spell",
+  "defaultMode": "spell",
+  "expReward": 35,
+  "itemCount": 11,
+  "language": "vi",
+  "version": "1.0.0",
+  "timestamp": 1775717259740,
+  "updatedAt": "9/4/2026",
+  "itemsFile": "items.json"
+}

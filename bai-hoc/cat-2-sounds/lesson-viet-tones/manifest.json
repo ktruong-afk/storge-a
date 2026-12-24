@@ -1,0 +1,13 @@
+{
+  "id": "lesson-viet-tones",
+  "timestamp": 1744100000005,
+  "title": "Sáu thanh điệu tiếng Việt",
+  "version": "1.0.0",
+  "description": "Luyện nghe và phân biệt 6 thanh: ngang huyền sắc hỏi ngã nặng qua âm tiết 'ma'.",
+  "type": "tones",
+  "defaultMode": "quiz",
+  "language": "vi",
+  "itemsFile": "items.json",
+  "itemCount": 6,
+  "updatedAt": "08/04/2026"
+}

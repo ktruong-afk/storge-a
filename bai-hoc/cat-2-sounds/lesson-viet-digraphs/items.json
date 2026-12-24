@@ -1,0 +1,68 @@
+[
+  {
+    "id": "item-ch",
+    "value": "ch",
+    "label": "ch",
+    "audio": "tts:ch"
+  },
+  {
+    "id": "item-gh",
+    "value": "gh",
+    "label": "gh",
+    "audio": "tts:gh"
+  },
+  {
+    "id": "item-gi",
+    "value": "gi",
+    "label": "gi",
+    "audio": "tts:gi"
+  },
+  {
+    "id": "item-kh",
+    "value": "kh",
+    "label": "kh",
+    "audio": "tts:kh"
+  },
+  {
+    "id": "item-ng",
+    "value": "ng",
+    "label": "ng",
+    "audio": "file:item-ng.mp3"
+  },
+  {
+    "id": "item-ngh",
+    "value": "ngh",
+    "label": "ngh",
+    "audio": "file:item-ngh.mp3"
+  },
+  {
+    "id": "item-nh",
+    "value": "nh",
+    "label": "nh",
+    "audio": "file:item-nh.mp3"
+  },
+  {
+    "id": "item-ph",
+    "value": "ph",
+    "label": "ph",
+    "audio": "tts:ph"
+  },
+  {
+    "id": "item-qu",
+    "value": "qu",
+    "label": "qu",
+    "audio": "file:item-qu.mp3"
+  },
+  {
+    "id": "item-th",
+    "value": "th",
+    "label": "th",
+    "audio": "tts:th"
+  },
+  {
+    "id": "item-tr",
+    "value": "tr",
+    "label": "tr",
+    "audio": "tts:tr"
+  }
+]

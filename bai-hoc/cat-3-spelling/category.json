@@ -1,0 +1,17 @@
+{
+  "id": "cat-3-spelling",
+  "order": 3,
+  "title": "Đánh vần",
+  "description": "Ghép phụ âm + nguyên âm + thanh điệu thành tiếng hoàn chỉnh.",
+  "level": 2,
+  "color": "#a78bfa",
+  "icon": "Vần",
+  "subLessonIds": [
+    "lesson-viet-spelling-basic",
+    "lesson-tone-family-ma",
+    "lesson-tone-family-ca",
+    "lesson-tone-family-ba"
+  ],
+  "totalExpReward": 390,
+  "updatedAt": "9/4/2026"
+}

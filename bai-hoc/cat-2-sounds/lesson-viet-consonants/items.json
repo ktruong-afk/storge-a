@@ -1,0 +1,172 @@
+[
+  {
+    "id": "item-b",
+    "value": "b",
+    "label": "b",
+    "audio": "file:item-b.mp3",
+    "readings": {
+      "nam": "bờ",
+      "bac": "bê"
+    }
+  },
+  {
+    "id": "item-c",
+    "value": "c",
+    "label": "c",
+    "audio": "tts:c",
+    "readings": {
+      "nam": "cờ",
+      "bac": "xê"
+    }
+  },
+  {
+    "id": "item-d",
+    "value": "d",
+    "label": "d",
+    "audio": "file:item-d.mp3",
+    "readings": {
+      "nam": "dờ",
+      "bac": "dê"
+    }
+  },
+  {
+    "id": "item-dd",
+    "value": "đ",
+    "label": "đ",
+    "audio": "tts:đ",
+    "readings": {
+      "nam": "đờ",
+      "bac": "đê"
+    }
+  },
+  {
+    "id": "item-g",
+    "value": "g",
+    "label": "g",
+    "audio": "file:item-g.mp3",
+    "readings": {
+      "nam": "gờ",
+      "bac": "giê"
+    }
+  },
+  {
+    "id": "item-h",
+    "value": "h",
+    "label": "h",
+    "audio": "tts:h",
+    "readings": {
+      "nam": "hờ",
+      "bac": "hát"
+    }
+  },
+  {
+    "id": "item-k",
+    "value": "k",
+    "label": "k",
+    "audio": "tts:k",
+    "readings": {
+      "nam": "cờ",
+      "bac": "ca"
+    }
+  },
+  {
+    "id": "item-l",
+    "value": "l",
+    "label": "l",
+    "audio": "file:item-l.mp3",
+    "readings": {
+      "nam": "lờ",
+      "bac": "e-lờ"
+    }
+  },
+  {
+    "id": "item-m",
+    "value": "m",
+    "label": "m",
+    "audio": "file:item-m.mp3",
+    "readings": {
+      "nam": "mờ",
+      "bac": "em-mờ"
+    }
+  },
+  {
+    "id": "item-n",
+    "value": "n",
+    "label": "n",
+    "audio": "tts:n",
+    "readings": {
+      "nam": "nờ",
+      "bac": "en-nờ"
+    }
+  },
+  {
+    "id": "item-p",
+    "value": "p",
+    "label": "p",
+    "audio": "file:item-p.mp3",
+    "readings": {
+      "nam": "pờ",
+      "bac": "pê"
+    }
+  },
+  {
+    "id": "item-q",
+    "value": "q",
+    "label": "q",
+    "audio": "file:item-q.mp3",
+    "readings": {
+      "nam": "quờ",
+      "bac": "quy"
+    }
+  },
+  {
+    "id": "item-r",
+    "value": "r",
+    "label": "r",
+    "audio": "tts:r",
+    "readings": {
+      "nam": "rờ",
+      "bac": "e-rờ"
+    }
+  },
+  {
+    "id": "item-s",
+    "value": "s",
+    "label": "s",
+    "audio": "tts:s",
+    "readings": {
+      "nam": "sờ",
+      "bac": "ét-sì"
+    }
+  },
+  {
+    "id": "item-t",
+    "value": "t",
+    "label": "t",
+    "audio": "file:item-t.mp3",
+    "readings": {
+      "nam": "tờ",
+      "bac": "tê"
+    }
+  },
+  {
+    "id": "item-v",
+    "value": "v",
+    "label": "v",
+    "audio": "tts:v",
+    "readings": {
+      "nam": "vờ",
+      "bac": "vê"
+    }
+  },
+  {
+    "id": "item-x",
+    "value": "x",
+    "label": "x",
+    "audio": "tts:x",
+    "readings": {
+      "nam": "xờ",
+      "bac": "ích-xì"
+    }
+  }
+]

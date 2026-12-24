@@ -1,0 +1,16 @@
+{
+  "id": "lesson-cat1-speed",
+  "categoryId": "cat-1-alphabet",
+  "order": 4,
+  "title": "Đếm ngược — nhận diện nhanh",
+  "description": "5 giây nhìn chữ rồi tự hỏi. Luyện phản xạ nhận mặt chữ.",
+  "type": "alphabet",
+  "defaultMode": "speed",
+  "expReward": 25,
+  "itemCount": 29,
+  "language": "vi",
+  "version": "1.0.0",
+  "timestamp": 1775717259696,
+  "updatedAt": "9/4/2026",
+  "itemsFile": "items.json"
+}

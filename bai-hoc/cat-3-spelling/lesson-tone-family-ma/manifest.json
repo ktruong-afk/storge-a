@@ -1,0 +1,16 @@
+{
+  "id": "lesson-tone-family-ma",
+  "categoryId": "cat-3-spelling",
+  "order": 2,
+  "title": "Gia đình \"ma\"",
+  "description": "ma × 6 thanh: ma · má · mà · mả · mã · mạ",
+  "type": "tone-family",
+  "defaultMode": "danh-van",
+  "expReward": 20,
+  "itemCount": 6,
+  "language": "vi",
+  "version": "1.0.0",
+  "timestamp": 1775717259750,
+  "updatedAt": "9/4/2026",
+  "itemsFile": "items.json"
+}

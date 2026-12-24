@@ -1,0 +1,16 @@
+{
+  "id": "lesson-cat1-quiz",
+  "categoryId": "cat-1-alphabet",
+  "order": 3,
+  "title": "Trắc nghiệm chữ cái",
+  "description": "Nghe âm, chọn đúng chữ. 4 lựa chọn mỗi câu.",
+  "type": "quiz",
+  "defaultMode": "quiz",
+  "expReward": 30,
+  "itemCount": 29,
+  "language": "vi",
+  "version": "1.0.0",
+  "timestamp": 1775717259696,
+  "updatedAt": "9/4/2026",
+  "itemsFile": "items.json"
+}
