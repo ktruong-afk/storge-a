@@ -12,6 +12,15 @@ Bài học, chữ trên màn hình, giọng đọc và tranh của app Union Lab
 
 Muốn quay về bản trước: mở **History** của file và lấy lại nội dung cũ.
 
+## Sửa trang chủ
+
+Mọi thông tin của trang chủ nằm trong một file: `trang-chu/thong-tin.json`.
+
+- `tai_ve.link`: dán đường dẫn bản cài vào đây thì nút **Tải về** hiện ra. Để trống thì trang ghi "Sắp có bản cài".
+- `tin_tuc`: thêm tin mới lên đầu danh sách.
+- `hoi_dap`: câu hỏi và câu trả lời.
+- `lien_he`: email, điện thoại, Zalo, Facebook. Mục nào để trống thì không hiện.
+
 ## Để gì ở đâu
 
 | Thư mục | Nội dung |

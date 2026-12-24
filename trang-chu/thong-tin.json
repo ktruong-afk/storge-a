@@ -1,0 +1,29 @@
+{
+  "ten": "Union",
+  "cau_chinh": "Học tiếng Việt cùng Union",
+  "mo_ta": "Bé nghe, ghép vần, tập viết rồi đọc được cả câu. Miễn phí, học được cả khi mất mạng.",
+  "tai_ve": {
+    "link": "",
+    "phien_ban": "",
+    "ghi_chu": "Dành cho máy tính Windows"
+  },
+  "tin_tuc": [
+    {
+      "ngay": "24/12/2026",
+      "tieu_de": "Bộ Tiếng Việt lớp 1 đang chờ cô giáo duyệt",
+      "noi_dung": "80 bài và 5 trò chơi đã xong bản đầu. Nhóm sửa theo góp ý rồi mới phát hành."
+    }
+  ],
+  "hoi_dap": [
+    { "hoi": "Union có mất tiền không?", "dap": "Không. Union miễn phí và không có quảng cáo." },
+    { "hoi": "Có cần mạng để học không?", "dap": "Chỉ cần mạng lúc tải bài. Tải xong, bé học được cả khi mất mạng." },
+    { "hoi": "Kết quả học của bé để ở đâu?", "dap": "Trên máy của gia đình. Union không gửi kết quả học đi đâu." },
+    { "hoi": "Người nước ngoài học được không?", "dap": "Được. App có lời giải nghĩa bằng tiếng Anh, Trung, Hàn, Nhật và hướng dẫn cách đọc sáu dấu thanh." }
+  ],
+  "lien_he": {
+    "email": "",
+    "dien_thoai": "",
+    "zalo": "",
+    "facebook": ""
+  }
+}

@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { homePage } from "./trang-chu.mjs";
 import { FORMAT, INDEX, indexProblem, jsonProblem, kindOf, setProblems } from "./rules.mjs";
 
 const SHARED = ["chu", "lop-1", "bai-hoc", "giong", "tranh"];
@@ -50,6 +51,12 @@ if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import
   const index = { format: FORMAT, made: new Date().toISOString(), files: Object.fromEntries(Object.entries(files).map(([p, [h, n]]) => [p, [h, n]])) };
   const whole = bad.length === 0 && indexProblem(index);
   if (whole) bad.push(whole);
+  // The home page people see in a browser; the app itself never reads it
+  let home = "";
+  if (fs.existsSync(path.join(root, "trang-chu/khung.html"))) {
+    const [owner, name] = (process.env.GITHUB_REPOSITORY ?? "ktruong-afk/storge-a").split("/");
+    try { home = homePage(root, `https://${owner.toLowerCase()}.github.io/${name}/`); } catch (e) { bad.push(`trang-chu/thong-tin.json: ${e.message}`); }
+  }
   if (bad.length > 0) {
     for (const line of bad.slice(0, 50)) console.error(process.env.GITHUB_ACTIONS ? `::error::${line}` : `LỖI  ${line}`);
     console.error(`Có ${bad.length} chỗ cần sửa. App vẫn dùng bản đúng gần nhất.`);
@@ -62,6 +69,10 @@ if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import
     for (const [name, [, , real]] of Object.entries(files)) {
       fs.mkdirSync(path.dirname(path.join(to, name)), { recursive: true });
       fs.copyFileSync(path.join(root, real), path.join(to, name));
+    }
+    if (home) {
+      fs.cpSync(path.join(root, "trang-chu"), path.join(to, "trang-chu"), { recursive: true, filter: (f) => !/\.(html|json)$/.test(f) });
+      fs.writeFileSync(path.join(to, "index.html"), home);
     }
     fs.writeFileSync(path.join(to, INDEX), JSON.stringify(index));
     // Without this GitHub leaves out names that begin with "_"
