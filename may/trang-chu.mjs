@@ -29,10 +29,13 @@ export function homePage(root, base) {
   const t = i.tai_ve ?? {}, c = i.lien_he ?? {}, news = i.tin_tuc ?? [], faq = i.hoi_dap ?? [];
   const link = (href, text) => `<a href="${safe(href)}">${safe(text)}</a>`;
   const contacts = [c.email && link(`mailto:${c.email}`, c.email), c.dien_thoai && link(`tel:${c.dien_thoai.replace(/[^\d+]/g, "")}`, c.dien_thoai), c.zalo && link(c.zalo, "Zalo"), c.facebook && link(c.facebook, "Facebook")].filter(Boolean);
+  const web = fs.existsSync(path.join(root, "ung-dung/index.html"));
   const parts = {
+    nut_web: web ? `<a class="nut${t.link ? " trang" : ""}" href="ung-dung/">Dùng thử trên web</a>` : "",
+    nut_web_nho: web && !t.link ? '<a class="nut" href="ung-dung/">Dùng thử</a>' : "",
     ten: safe(i.ten), cau_chinh: safe(i.cau_chinh), mo_ta: safe(i.mo_ta), goc: safe(base),
-    nut_tai: t.link ? `<a class="nut" href="${safe(t.link)}">Tải về miễn phí</a>` : '<span class="nut cho">Sắp có bản cài</span>',
-    nut_tai_nho: t.link ? `<a class="nut" href="${safe(t.link)}">Tải về</a>` : '<span class="nut cho">Sắp ra mắt</span>',
+    nut_tai: t.link ? `<a class="nut" href="${safe(t.link)}">Tải về miễn phí</a>` : '<span class="nut cho">Bản cài sắp có</span>',
+    nut_tai_nho: t.link ? `<a class="nut" href="${safe(t.link)}">Tải về</a>` : web ? "" : '<span class="nut cho">Sắp ra mắt</span>',
     ghi_chu_tai: t.ghi_chu || t.phien_ban ? `<p class="nho">${safe([t.ghi_chu, t.phien_ban && `bản ${t.phien_ban}`].filter(Boolean).join(", "))}</p>` : "",
     tin_tuc: news.length ? `<section id="tin" class="tin"><h2>Tin mới</h2><ul>${news.map((n) => `<li><time>${safe(n.ngay)}</time><b>${safe(n.tieu_de)}</b><p>${safe(n.noi_dung)}</p></li>`).join("")}</ul></section>` : "",
     hoi_dap: faq.length ? `<section class="tin"><h2>Phụ huynh hay hỏi</h2><div>${faq.map((q, n) => `<details${n === 0 ? " open" : ""}><summary>${safe(q.hoi)}</summary><p>${safe(q.dap)}</p></details>`).join("")}</div></section>` : "",

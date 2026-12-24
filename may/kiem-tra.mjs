@@ -73,6 +73,8 @@ if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import
     if (home) {
       fs.cpSync(path.join(root, "trang-chu"), path.join(to, "trang-chu"), { recursive: true, filter: (f) => !/\.(html|json)$/.test(f) });
       fs.writeFileSync(path.join(to, "index.html"), home);
+      // The app itself, to try in a browser: made by scripts/noi-dung/web.mjs in the project
+      if (fs.existsSync(path.join(root, "ung-dung/index.html"))) fs.cpSync(path.join(root, "ung-dung"), path.join(to, "ung-dung"), { recursive: true });
     }
     fs.writeFileSync(path.join(to, INDEX), JSON.stringify(index));
     // Without this GitHub leaves out names that begin with "_"

@@ -36,6 +36,10 @@ Mọi thông tin của trang chủ nằm trong một file: `trang-chu/thong-tin.
 
 Xoá file là app bỏ theo.
 
+## App chạy trên web
+
+Thư mục `ung-dung` là app đã dựng sẵn, mở ở `https://ktruong-afk.github.io/storge-a/ung-dung/`. Không sửa tay ở đây: người làm app dựng lại rồi đưa lên bằng `DUA-WEB.cmd`. Bài học trên web cũng lấy từ kho này, nên sửa bài thì web đổi theo ngay.
+
 ## Bài do thầy cô gửi
 
 Thầy cô bấm **Tạo bài › Chép bài** trong app rồi dán vào mục **Issues**. Bài dán vào đã ghi sẵn tên từng file: duyệt xong thì tạo đúng các file đó (**Add file › Create new file**) và lưu.
