@@ -10,6 +10,7 @@ const NAME = "[\\p{L}\\p{N}_][\\p{L}\\p{N}_ -]{0,119}";
 const KINDS = [
   ["chu", /^chu\/[a-z]{2}(-[A-Za-z]{2,4})?\.json$/, 1e6],
   ["lop1", /^lop-1\/tap-1\.json$/, 4e6],
+  ["bia", /^lop-1\/bia\.json$/, 1e5],
   ["danh-muc", new RegExp(`^bai-hoc/${NAME}/category\\.json$`, "u"), 1e5],
   ["bai", new RegExp(`^bai-hoc/${NAME}/${NAME}/manifest\\.json$`, "u"), 1e5],
   ["muc", new RegExp(`^bai-hoc/${NAME}/${NAME}/items\\.json$`, "u"), 2e6],
@@ -21,6 +22,15 @@ const MAX_FILES = 20000, MAX_TOTAL = 800e6;
 
 /** The kind of a file, or null when the app has no use for it. */
 export const kindOf = (path) => (path === path.normalize("NFC") && KINDS.find(([, shape]) => shape.test(path))?.[0]) || null;
+/**
+ * The set a file is downloaded with: one lesson, or the whole grade 1 set. Null for what everybody gets:
+ * names and descriptions for the Community list, and words on screen.
+ */
+export function packOf(path) {
+  const kind = kindOf(path);
+  if (kind === "lop1") return "lop-1";
+  return kind === "muc" ? path.slice(0, path.lastIndexOf("/")) : kind === "tieng-bai" ? path.split("/").slice(0, 3).join("/") : null;
+}
 export const isAudio = (path) => path.endsWith(".mp3");
 const maxSize = (path) => KINDS.find(([, shape]) => shape.test(path))[2];
 
@@ -46,6 +56,7 @@ export function jsonProblem(path, v) {
   switch (kindOf(path)) {
     case "chu": return isObj(v) && Object.values(v).every((x) => typeof x === "string") ? null : "mỗi dòng phải là \"mã\": \"chữ\"";
     case "danh-muc": return isObj(v) && typeof v.title === "string" && Number.isFinite(v.order) && texts(v.subLessonIds) ? null : "danh mục cần title, order, subLessonIds";
+    case "bia": return isObj(v) && typeof v.title === "string" && Number.isInteger(v.lessons) && v.lessons > 0 ? null : "bìa cần title và số bài (lessons)";
     case "bai": return isObj(v) && typeof v.title === "string" && v.title ? null : "bài học cần title";
     case "muc": {
       if (!Array.isArray(v) || v.length === 0) return "bài học chưa có mục nào";
@@ -70,6 +81,8 @@ export function jsonProblem(path, v) {
 /** What one file alone cannot show: a lesson without its other half, a category naming a lesson that is not there. */
 export function setProblems(files, jsonOf) {
   const out = [], all = new Set(files);
+  if (all.has("lop-1/tap-1.json") !== all.has("lop-1/bia.json")) out.push("lop-1: cần đủ cả tap-1.json và bia.json");
+  else if (all.has("lop-1/bia.json") && jsonOf("lop-1/bia.json")?.lessons !== jsonOf("lop-1/tap-1.json")?.lessons?.length) out.push("lop-1/bia.json: số bài khác với tap-1.json");
   for (const p of files) {
     const kind = kindOf(p), dir = p.slice(0, p.lastIndexOf("/"));
     if (kind === "bai" && !all.has(`${dir}/items.json`)) out.push(`${p}: thiếu items.json`);

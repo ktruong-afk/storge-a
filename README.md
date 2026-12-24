@@ -1,8 +1,8 @@
 # Nội dung Union Lab
 
-Bài học, chữ trên màn hình, giọng đọc và tranh của app Union Lab. App chỉ điều phối: mở lên là tải nội dung từ đây về máy, sau đó học được cả khi mất mạng.
+Bài học, chữ trên màn hình, giọng đọc và tranh của app Union Lab. App chỉ điều phối: mục **Cộng đồng** lấy thẳng danh sách từ đây, ai cần bài nào thì bấm **Tải** bài đó, sau đó học được cả khi mất mạng.
 
-**Sửa ở đây là app của mọi người đổi theo, không phải cài lại.** Sau khi lưu, chờ 1 đến 2 phút cho máy kiểm tra. App xem có gì mới mỗi lần mở (cách nhau ít nhất 10 phút), hoặc khi bấm **Cài đặt › Tìm bài mới**.
+**Sửa ở đây là app của mọi người đổi theo, không phải cài lại.** Sau khi lưu, chờ 1 đến 2 phút cho máy kiểm tra. App lấy lại danh sách mỗi lần mở Cộng đồng; bài đã tải mà có sửa thì tự cập nhật.
 
 ## Sửa nhanh trên web
 
@@ -23,7 +23,7 @@ Muốn quay về bản trước: mở **History** của file và lấy lại n�
 | `giong/<chữ>.mp3` | Giọng đọc dùng chung, ví dụ `giong/bàn.mp3`. Tên kiểu Telex (`banf.mp3`) cũng được và được dùng trước |
 | `tranh/<tiếng>.webp` | Tranh của một tiếng, vuông, nền trong. Có tranh ở đây thì thay tranh sẵn trong app |
 | `chu/vi.json`, `chu/en.json` | Sửa chữ trên màn hình: `"mã": "chữ mới"`. Chỉ ghi dòng cần sửa |
-| `lop-1/tap-1.json` | Bộ lớp 1. Có file này thì bộ lớp 1 mở trong app; bỏ đi thì đóng lại |
+| `lop-1/tap-1.json`, `lop-1/bia.json` | Bộ lớp 1 và tên, số bài để hiện trong Cộng đồng. Bỏ cả hai thì bộ này không còn trong app |
 
 Xoá file là app bỏ theo.
 
