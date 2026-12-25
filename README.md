@@ -36,6 +36,10 @@ Mọi thông tin của trang chủ nằm trong một file: `trang-chu/thong-tin.
 
 Xoá file là app bỏ theo.
 
+## Ghi phiên bản mới
+
+Mở `trang-chu/thong-tin.json`, thêm một mục lên đầu `nhat_ky`: `phien_ban`, `ngay`, `moi` (có gì mới) và `da_sua` (đã sửa lỗi gì). Trang Cộng đồng tự hiện, bản mới nhất nằm trên cùng.
+
 ## Bài do thầy cô gửi
 
 Thầy cô bấm **Tạo bài › Chép bài** trong app rồi dán vào mục **Issues**. Bài dán vào đã ghi sẵn tên từng file: duyệt xong thì tạo đúng các file đó (**Add file › Create new file**) và lưu.

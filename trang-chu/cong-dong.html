@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cộng đồng {{ten}}</title>
+<meta name="description" content="Hỏi đáp, chia sẻ cách dạy bé học tiếng Việt, và xem {{ten}} có gì mới.">
+<meta property="og:title" content="Cộng đồng {{ten}}">
+<meta property="og:image" content="{{goc}}trang-chu/anh/home.webp">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" href="trang-chu/anh/union-48.png">
+<link rel="apple-touch-icon" href="trang-chu/anh/union-180.png">
+<link rel="stylesheet" href="trang-chu/kieu.css">
+<link rel="stylesheet" href="trang-chu/cong-dong.css">
+</head>
+<body data-may-chu="{{may_chu}}">
+<a class="qua" href="#trao-doi">Tới phần trao đổi</a>
+<header class="dau">
+  <a class="hieu" href="./"><img src="trang-chu/anh/union-48.png" alt="" width="40" height="40"><b>{{ten}}</b></a>
+  <nav aria-label="Mục trong trang"><a href="#trao-doi">Trao đổi</a><a href="#phien-ban">Phiên bản</a><a href="./">Giới thiệu</a></nav>
+  <button type="button" class="nut trang" id="toi" hidden>Đăng nhập</button>
+</header>
+<main class="cd">
+  <section id="trao-doi" aria-labelledby="cd-ten">
+    <div class="cd-dau"><div><h1 id="cd-ten">Cộng đồng {{ten}}</h1><p>Hỏi đáp, chia sẻ cách dạy bé, báo chỗ cần sửa.</p></div><button type="button" class="nut" id="viet" hidden>Viết bài</button></div>
+    <div id="khu" aria-live="polite"><p class="cd-trong">Phần trao đổi sắp mở. Trong lúc chờ, bạn gửi góp ý ở <a href="{{gop_y}}">trang góp ý</a> nhé.</p></div>
+  </section>
+  <aside>
+    <section class="cd-app" aria-labelledby="cd-app"><img src="trang-chu/anh/union-180.png" alt="" width="72" height="72"><div><h2 id="cd-app">App {{ten}}</h2><p>{{mo_ta}}</p></div>
+      <div class="nut-hang">{{nut_tai}}</div>{{ghi_chu_tai}}</section>
+    <section id="phien-ban" aria-labelledby="cd-pb"><h2 id="cd-pb">Phiên bản</h2>{{nhat_ky}}</section>
+  </aside>
+</main>
+<footer>
+  <img src="trang-chu/anh/union-co-vu.webp" alt="" width="544" height="760" loading="lazy">
+  <div><b>{{ten}}</b><p>App học tiếng Việt miễn phí cho các bé và cho người nước ngoài.</p>{{lien_he}}<p class="nho"><a href="rieng-tu.html">Chính sách riêng tư</a></p></div>
+</footer>
+<script src="trang-chu/cong-dong.js"></script>
+</body>
+</html>

@@ -7,6 +7,22 @@
     "phien_ban": "",
     "ghi_chu": "Dành cho máy tính Windows"
   },
+  "nhat_ky": [
+    {
+      "phien_ban": "2.0",
+      "ngay": "Sắp phát hành",
+      "moi": [
+        "Bộ Tiếng Việt lớp 1: 80 bài, 5 trò chơi",
+        "Thỏ Union 3D dạy đọc, cho nhìn khẩu hình",
+        "Bài học tải về từ Cộng đồng, học được khi mất mạng",
+        "Người lớn đăng nhập để giữ tiến độ khi đổi máy"
+      ],
+      "da_sua": [
+        "Các màn trên điện thoại không còn bị ép chữ hay tràn ngang",
+        "Nút Xóa tiến độ học giờ xóa hết, không còn sót bài cũ"
+      ]
+    }
+  ],
   "tin_tuc": [
     {
       "ngay": "24/12/2026",
@@ -17,7 +33,7 @@
   "hoi_dap": [
     { "hoi": "Union có mất tiền không?", "dap": "Không. Union miễn phí và không có quảng cáo." },
     { "hoi": "Có cần mạng để học không?", "dap": "Chỉ cần mạng lúc tải bài. Tải xong, bé học được cả khi mất mạng." },
-    { "hoi": "Kết quả học của bé để ở đâu?", "dap": "Trên máy của gia đình. Union không gửi kết quả học đi đâu." },
+    { "hoi": "Kết quả học của bé để ở đâu?", "dap": "Trên máy của gia đình. Chỉ khi người lớn đăng nhập, tiến độ mới được giữ thêm trong tài khoản để đổi máy không mất." },
     { "hoi": "Người nước ngoài học được không?", "dap": "Được. App có lời giải nghĩa bằng tiếng Anh, Trung, Hàn, Nhật và hướng dẫn cách đọc sáu dấu thanh." }
   ],
   "lien_he": {
