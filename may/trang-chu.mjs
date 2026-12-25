@@ -21,7 +21,7 @@ export function infoProblems(i) {
   return out;
 }
 
-export function homePage(root, base) {
+export function homePage(root, base, file = "khung.html") {
   const dir = path.join(root, "trang-chu");
   const i = JSON.parse(fs.readFileSync(path.join(dir, "thong-tin.json"), "utf8"));
   const bad = infoProblems(i);
@@ -39,7 +39,8 @@ export function homePage(root, base) {
     ghi_chu_tai: t.ghi_chu || t.phien_ban ? `<p class="nho">${safe([t.ghi_chu, t.phien_ban && `bản ${t.phien_ban}`].filter(Boolean).join(", "))}</p>` : "",
     tin_tuc: news.length ? `<section id="tin" class="tin"><h2>Tin mới</h2><ul>${news.map((n) => `<li><time>${safe(n.ngay)}</time><b>${safe(n.tieu_de)}</b><p>${safe(n.noi_dung)}</p></li>`).join("")}</ul></section>` : "",
     hoi_dap: faq.length ? `<section class="tin"><h2>Phụ huynh hay hỏi</h2><div>${faq.map((q, n) => `<details${n === 0 ? " open" : ""}><summary>${safe(q.hoi)}</summary><p>${safe(q.dap)}</p></details>`).join("")}</div></section>` : "",
+    lien_he_ro: contacts.length ? contacts.join(", ") : link(`https://github.com/${new URL(base).hostname.split(".")[0]}${new URL(base).pathname.replace(/\/$/, "")}/issues`, "trang góp ý của Union"),
     lien_he: contacts.length ? `<div class="lien-he">${contacts.join("")}</div>` : "",
   };
-  return fs.readFileSync(path.join(dir, "khung.html"), "utf8").replace(/\{\{(\w+)\}\}/g, (_, k) => parts[k] ?? "");
+  return fs.readFileSync(path.join(dir, file), "utf8").replace(/\{\{(\w+)\}\}/g, (_, k) => parts[k] ?? "");
 }

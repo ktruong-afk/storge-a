@@ -52,10 +52,11 @@ if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import
   const whole = bad.length === 0 && indexProblem(index);
   if (whole) bad.push(whole);
   // The home page people see in a browser; the app itself never reads it
-  let home = "";
+  let privacy, home = "";
   if (fs.existsSync(path.join(root, "trang-chu/khung.html"))) {
     const [owner, name] = (process.env.GITHUB_REPOSITORY ?? "ktruong-afk/storge-a").split("/");
-    try { home = homePage(root, `https://${owner.toLowerCase()}.github.io/${name}/`); } catch (e) { bad.push(`trang-chu/thong-tin.json: ${e.message}`); }
+    const base = `https://${owner.toLowerCase()}.github.io/${name}/`;
+    try { home = homePage(root, base); privacy = homePage(root, base, "rieng-tu.html"); } catch (e) { bad.push(`trang-chu/thong-tin.json: ${e.message}`); }
   }
   if (bad.length > 0) {
     for (const line of bad.slice(0, 50)) console.error(process.env.GITHUB_ACTIONS ? `::error::${line}` : `LỖI  ${line}`);
@@ -73,6 +74,7 @@ if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import
     if (home) {
       fs.cpSync(path.join(root, "trang-chu"), path.join(to, "trang-chu"), { recursive: true, filter: (f) => !/\.(html|json)$/.test(f) });
       fs.writeFileSync(path.join(to, "index.html"), home);
+      fs.writeFileSync(path.join(to, "rieng-tu.html"), privacy);
       // The app itself, to try in a browser: made by scripts/noi-dung/web.mjs in the project
       if (fs.existsSync(path.join(root, "ung-dung/index.html"))) fs.cpSync(path.join(root, "ung-dung"), path.join(to, "ung-dung"), { recursive: true });
     }
