@@ -3,6 +3,8 @@
  * GitHub (scripts/noi-dung/kho/may/kiem-tra.mjs) all use this one file.
  * Content is data only: no page and no script, so nothing downloaded can run.
  */
+import { inUseProblem, SKIN_IN_USE, skinProblem } from "./skin.mjs";
+
 export const INDEX = "danh-muc.json";
 export const FORMAT = 1;
 
@@ -11,6 +13,7 @@ const KINDS = [
   ["chu", /^chu\/[a-z]{2}(-[A-Za-z]{2,4})?\.json$/, 1e6],
   ["lop1", /^lop-1\/tap-1\.json$/, 4e6],
   ["bia", /^lop-1\/bia\.json$/, 1e5],
+  ["giao-dien", /^giao-dien\/[a-z0-9-]{1,40}\.json$/, 1e4],
   ["danh-muc", new RegExp(`^bai-hoc/${NAME}/category\\.json$`, "u"), 1e5],
   ["bai", new RegExp(`^bai-hoc/${NAME}/${NAME}/manifest\\.json$`, "u"), 1e5],
   ["muc", new RegExp(`^bai-hoc/${NAME}/${NAME}/items\\.json$`, "u"), 2e6],
@@ -55,6 +58,7 @@ export function indexProblem(index) {
 export function jsonProblem(path, v) {
   switch (kindOf(path)) {
     case "chu": return isObj(v) && Object.values(v).every((x) => typeof x === "string") ? null : "mỗi dòng phải là \"mã\": \"chữ\"";
+    case "giao-dien": return path === SKIN_IN_USE ? inUseProblem(v) : skinProblem(v);
     case "danh-muc": return isObj(v) && typeof v.title === "string" && Number.isFinite(v.order) && texts(v.subLessonIds) ? null : "danh mục cần title, order, subLessonIds";
     case "bia": return isObj(v) && typeof v.title === "string" && Number.isInteger(v.lessons) && v.lessons > 0 ? null : "bìa cần title và số bài (lessons)";
     case "bai": return isObj(v) && typeof v.title === "string" && v.title ? null : "bài học cần title";
@@ -83,6 +87,7 @@ export function setProblems(files, jsonOf) {
   const out = [], all = new Set(files);
   if (all.has("lop-1/tap-1.json") !== all.has("lop-1/bia.json")) out.push("lop-1: cần đủ cả tap-1.json và bia.json");
   else if (all.has("lop-1/bia.json") && jsonOf("lop-1/bia.json")?.lessons !== jsonOf("lop-1/tap-1.json")?.lessons?.length) out.push("lop-1/bia.json: số bài khác với tap-1.json");
+  if (all.has(SKIN_IN_USE)) for (const [k, id] of Object.entries(jsonOf(SKIN_IN_USE) ?? {})) if (typeof id === "string" && !all.has(`giao-dien/${id}.json`)) out.push(`${SKIN_IN_USE}: "${k}" chọn bộ "${id}" nhưng chưa có file giao-dien/${id}.json`);
   for (const p of files) {
     const kind = kindOf(p), dir = p.slice(0, p.lastIndexOf("/"));
     if (kind === "bai" && !all.has(`${dir}/items.json`)) out.push(`${p}: thiếu items.json`);

@@ -1,0 +1,27 @@
+{
+  "ten": "Tết",
+  "mau": {
+    "nen": [
+      "#FFF0DC",
+      "#FFF6E6",
+      "#FFE6E0"
+    ],
+    "chinh": "#D8342B",
+    "phu": "#E0861A",
+    "hong": "#E23D5A",
+    "cam": "#F08A1D",
+    "tim": "#B3264A",
+    "vang": "#FFC93C",
+    "ngoc": "#2F9E6E",
+    "chu": "#4A1A14"
+  },
+  "canh": {
+    "chao": "spring",
+    "hoc": "lang-que",
+    "tro-choi": "pho-den-long",
+    "cong-dong": "pho-den-long",
+    "tien-do": "ruong-bac-thang",
+    "cai-dat": "pho-den-long",
+    "web": "spring"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ten": "Kẹo ngọt",
+  "mau": {
+    "nen": [
+      "#FFEAF4",
+      "#F4EAFF",
+      "#FFF4E3"
+    ],
+    "chinh": "#E8488F",
+    "phu": "#9A6BF2",
+    "hong": "#FF6FA8",
+    "cam": "#FF9552",
+    "tim": "#A05CE8",
+    "vang": "#FFD25E",
+    "ngoc": "#35B8B0",
+    "chu": "#40214F"
+  },
+  "canh": {
+    "chao": "candy",
+    "hoc": "spring",
+    "tro-choi": "candy",
+    "cong-dong": "candy",
+    "tien-do": "spring",
+    "cai-dat": "sky",
+    "web": "candy"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ten": "Đêm trăng",
+  "mau": {
+    "nen": [
+      "#DFE4FF",
+      "#EBE3FF",
+      "#F6E8FB"
+    ],
+    "chinh": "#5B5FE0",
+    "phu": "#7A5CE6",
+    "hong": "#D95BB0",
+    "cam": "#F2994A",
+    "tim": "#6A48DD",
+    "vang": "#FFD966",
+    "ngoc": "#3AA9B8",
+    "chu": "#241F52"
+  },
+  "canh": {
+    "chao": "dem-trang",
+    "hoc": "dem-trang",
+    "tro-choi": "dem-trang",
+    "cong-dong": "pho-den-long",
+    "tien-do": "dem-trang",
+    "cai-dat": "dem-trang",
+    "web": "dem-trang"
+  }
+}

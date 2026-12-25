@@ -1,6 +1,7 @@
 /** Makes the home page from trang-chu/khung.html and the words in trang-chu/thong-tin.json. */
 import fs from "node:fs";
 import path from "node:path";
+import { cssOf, SKIN_IN_USE, webVars } from "./skin.mjs";
 
 const safe = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const isText = (v) => typeof v === "string";
@@ -22,6 +23,13 @@ export function infoProblems(i) {
   return out;
 }
 
+/** The skin the web pages wear: its name in giao-dien/dang-dung.json, its painting in trang-chu/anh/canh. */
+export function webSkin(root) {
+  const read = (p) => { try { return JSON.parse(fs.readFileSync(path.join(root, p), "utf8")); } catch { return null; } };
+  const skin = read(`giao-dien/${read(SKIN_IN_USE)?.web ?? "mac-dinh"}.json`), painting = skin?.canh?.web, file = painting && `trang-chu/anh/canh/${painting}.webp`;
+  return { vars: webVars(skin), painting: file && fs.existsSync(path.join(root, file)) ? file : null };
+}
+
 export function homePage(root, base, file = "khung.html") {
   const dir = path.join(root, "trang-chu");
   const i = JSON.parse(fs.readFileSync(path.join(dir, "thong-tin.json"), "utf8"));
@@ -36,7 +44,10 @@ export function homePage(root, base, file = "khung.html") {
   const points = (title, list) => (list?.length ? `<h3>${title}</h3><ul>${list.map((x) => `<li>${safe(x)}</li>`).join("")}</ul>` : "");
   // The newest version is open, older ones open with a click
   const versions = (i.nhat_ky ?? []).map((v, n) => { const name = `<b>Bản ${safe(v.phien_ban)}</b><time>${safe(v.ngay)}</time>`, body = points("Mới", v.moi) + points("Đã sửa", v.da_sua); return n === 0 ? `<div class="pb"><div class="pb-dau">${name}</div>${body}</div>` : `<details class="pb"><summary>${name}</summary>${body}</details>`; });
+  const { vars, painting } = webSkin(root);
+  if (painting) Object.assign(vars, { "--canh": `url(${painting.replace("trang-chu/", "")})`, "--man": "linear-gradient(90deg, rgba(255,255,255,.82), rgba(255,255,255,.5) 45%, transparent 72%)", "--man-doc": "linear-gradient(rgba(255,255,255,.84), rgba(255,255,255,.72) 50%, transparent 74%)" });
   const parts = {
+    giao_dien: Object.keys(vars).length ? `<style>:root{${cssOf(vars)}}</style>\n` : "",
     may_chu: safe(/^(https:\/\/|http:\/\/localhost)/.test(server) ? server : ""), gop_y: safe(issues),
     nhat_ky: versions.join("") || "<p>Chưa có bản nào.</p>",
     ten: safe(i.ten), cau_chinh: safe(i.cau_chinh), mo_ta: safe(i.mo_ta), goc: safe(base),

@@ -36,6 +36,24 @@ Mọi thông tin của trang chủ nằm trong một file: `trang-chu/thong-tin.
 
 Xoá file là app bỏ theo.
 
+## Đổi giao diện cho app và web
+
+Mở `giao-dien/dang-dung.json`, ghi tên bộ muốn dùng rồi lưu:
+
+```json
+{ "app": "tet", "web": "tet" }
+```
+
+App đổi màu ở lần mở sau, web đổi sau vài phút. Có sẵn: `mac-dinh`, `bien-xanh`, `keo-ngot`, `tet`, `dem-trang`. Ai đã tự chọn màu trong Cài đặt của app thì vẫn giữ màu của họ.
+
+Làm bộ mới: chép một file trong `giao-dien`, đặt tên chữ thường không dấu, đổi các màu. Bỏ màu nào thì phần đó giữ như mặc định.
+
+- `nen`: 1 đến 3 màu nền nhạt. `chinh`: nút chính. `phu`: viền, mục đang chọn. `chu`: chữ, phải đậm.
+- `hong`, `cam`, `tim`, `vang`, `ngoc`: các màu nhấn.
+- `canh`: tranh nền từng chỗ. Chỗ: `chao`, `hoc`, `tro-choi`, `cong-dong`, `tien-do`, `cai-dat`, `web`. Tranh: `bien`, `candy`, `day-bien`, `dem-trang`, `farm`, `forest`, `hero-meadow`, `lang-que`, `pho-den-long`, `playground`, `ruong-bac-thang`, `sky`, `spring`.
+
+Màu quá nhạt làm khó đọc thì kho báo lỗi và app giữ bộ đang dùng.
+
 ## Ghi phiên bản mới
 
 Mở `trang-chu/thong-tin.json`, thêm một mục lên đầu `nhat_ky`: `phien_ban`, `ngay`, `moi` (có gì mới) và `da_sua` (đã sửa lỗi gì). Trang Cộng đồng tự hiện, bản mới nhất nằm trên cùng.

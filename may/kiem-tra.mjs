@@ -7,10 +7,10 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { homePage } from "./trang-chu.mjs";
+import { homePage, webSkin } from "./trang-chu.mjs";
 import { FORMAT, INDEX, indexProblem, jsonProblem, kindOf, setProblems } from "./rules.mjs";
 
-const SHARED = ["chu", "lop-1", "bai-hoc", "giong", "tranh"];
+const SHARED = ["giao-dien", "chu", "lop-1", "bai-hoc", "giong", "tranh"];
 
 export function readAll(root) {
   const files = {}, json = new Map(), bad = [];
@@ -72,7 +72,9 @@ if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import
       fs.copyFileSync(path.join(root, real), path.join(to, name));
     }
     if (home) {
-      fs.cpSync(path.join(root, "trang-chu"), path.join(to, "trang-chu"), { recursive: true, filter: (f) => !/\.(html|json)$/.test(f) });
+      fs.cpSync(path.join(root, "trang-chu"), path.join(to, "trang-chu"), { recursive: true, filter: (f) => !/\.(html|json)$/.test(f) && !/[\\/]canh$/.test(f) });
+      const { painting } = webSkin(root);
+      if (painting) { fs.mkdirSync(path.dirname(path.join(to, painting)), { recursive: true }); fs.copyFileSync(path.join(root, painting), path.join(to, painting)); }
       fs.writeFileSync(path.join(to, "index.html"), home);
       fs.writeFileSync(path.join(to, "rieng-tu.html"), privacy);
       fs.writeFileSync(path.join(to, "cong-dong.html"), talk);

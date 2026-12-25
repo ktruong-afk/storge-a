@@ -1,0 +1,27 @@
+{
+  "ten": "Biển xanh",
+  "mau": {
+    "nen": [
+      "#DDF5FF",
+      "#E3F0FF",
+      "#E6FBF6"
+    ],
+    "chinh": "#0FA3B8",
+    "phu": "#1F86E8",
+    "hong": "#FF7466",
+    "cam": "#FF9A3C",
+    "tim": "#4F7DF0",
+    "vang": "#FFD54A",
+    "ngoc": "#12B59A",
+    "chu": "#12304F"
+  },
+  "canh": {
+    "chao": "bien",
+    "hoc": "bien",
+    "tro-choi": "day-bien",
+    "cong-dong": "bien",
+    "tien-do": "day-bien",
+    "cai-dat": "sky",
+    "web": "bien"
+  }
+}
